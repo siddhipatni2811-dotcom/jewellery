@@ -6,7 +6,7 @@ import { LoadingScreen } from "@/components/loading-screen";
 import { LuxuryCursor } from "@/components/luxury-cursor";
 import Home from "@/pages/home";
 import { useEffect } from "react";
-import Lenis from "@studio-freight/lenis";
+import Lenis from "lenis";
 
 const queryClient = new QueryClient();
 

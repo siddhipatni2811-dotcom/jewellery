@@ -1,10 +1,8 @@
-import { Suspense, useEffect, useRef, useState } from "react";
-import { Scene } from "@/components/3d-scene";
+import { useEffect, useRef, useState } from "react";
 import { products, galleryImages, testimonials } from "@/lib/data";
 import { motion, useScroll, useTransform, useMotionValue, useSpring } from "framer-motion";
 import { ShoppingBag, Star, ArrowRight, Instagram, Play, Pause, Music, Eye } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { ParticleBackground } from "@/components/particle-background";
 import { CartSidebar } from "@/components/cart-sidebar";
 import { QuickViewModal } from "@/components/quick-view-modal";
 
@@ -49,7 +47,19 @@ export default function Home() {
 
   return (
     <main className="relative min-h-screen bg-[#0a0a0f] overflow-hidden selection:bg-[#f4a7c3] selection:text-[#0a0a0f]">
-      <ParticleBackground />
+      {/* Video Background */}
+      <div className="fixed inset-0 w-full h-full object-cover z-0 pointer-events-none overflow-hidden">
+        <video
+          autoPlay
+          loop
+          muted
+          playsInline
+          className="w-full h-full object-cover opacity-30 transition-opacity duration-1000"
+        >
+          <source src="/Close-up_sparkle_shots_of_jewellery_202605201456.mp4" type="video/mp4" />
+        </video>
+      </div>
+
       <CartSidebar isOpen={cartOpen} onClose={() => setCartOpen(false)} cart={cart} />
       <QuickViewModal 
         isOpen={!!quickViewProduct} 
@@ -110,9 +120,6 @@ export default function Home() {
 
       {/* Hero Section */}
       <section className="relative h-screen flex flex-col items-center justify-center z-10 px-4">
-        <Suspense fallback={<div className="absolute inset-0 flex items-center justify-center"><div className="w-8 h-8 rounded-full border-t-2 border-[#f4a7c3] animate-spin" /></div>}>
-          <Scene />
-        </Suspense>
         
         <div className="relative z-20 text-center mt-32 pointer-events-auto">
           <motion.div
