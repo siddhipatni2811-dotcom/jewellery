@@ -1,0 +1,62 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "5GUp5oVu_9qWYXvs4IhYN"
+uri = "file://artifacts/pinkgem-studio/src/assets/images/ring.png"
+type = "image"
+title = "Pink Diamond Ring"
+
+[[generated]]
+id = "1B72o5Nb-wDjAUsxr4EDi"
+uri = "file://artifacts/pinkgem-studio/src/assets/images/necklace.png"
+type = "image"
+title = "Rose Gold Necklace"
+
+[[generated]]
+id = "iqIKGxTCPDco9RYh6GxUe"
+uri = "file://artifacts/pinkgem-studio/src/assets/images/earrings.png"
+type = "image"
+title = "Pearl Earrings"
+
+[[generated]]
+id = "SOQs0eT5-KNITaiNuamC0"
+uri = "file://artifacts/pinkgem-studio/src/assets/images/bracelet.png"
+type = "image"
+title = "Royal Pink Bracelet"
+
+[[generated]]
+id = "mp05Otex5ggBmv9O_jLpa"
+uri = "file://artifacts/pinkgem-studio/src/assets/images/pendant.png"
+type = "image"
+title = "Crystal Pendant Set"
+
+[[generated]]
+id = "JoNQ3fsvXws8NGHzCKNtS"
+uri = "file://artifacts/pinkgem-studio/src/assets/images/bridal.png"
+type = "image"
+title = "Queen Bridal Set"
+
+[[generated]]
+id = "AYy0bow6CZjk2Gp7MN-JO"
+uri = "file://artifacts/pinkgem-studio/src/assets/images/gallery1.png"
+type = "image"
+title = "Gallery Image 1"
+
+[[generated]]
+id = "d8tWni4WOgkFr_xoH55ri"
+uri = "file://artifacts/pinkgem-studio/src/assets/images/gallery2.png"
+type = "image"
+title = "Gallery Image 2"
+
+[[generated]]
+id = "_XuAGid5YKyiFI_fbzFvX"
+uri = "file://artifacts/pinkgem-studio/src/assets/images/gallery3.png"
+type = "image"
+title = "Gallery Image 3"
+
+[[generated]]
+id = "Dy5gyi_PNgkyJaOAtwl4Y"
+uri = "file://artifacts/pinkgem-studio/src/assets/images/gallery4.png"
+type = "image"
+title = "Gallery Image 4"

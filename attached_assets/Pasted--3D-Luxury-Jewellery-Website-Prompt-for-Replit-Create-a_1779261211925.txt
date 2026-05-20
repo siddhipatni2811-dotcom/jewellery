@@ -1,0 +1,165 @@
+# 3D Luxury Jewellery Website Prompt for Replit
+
+Create a world-class ultra luxury 3D jewellery website for **PinkGem Studio**.
+The website should feel premium, cinematic, feminine, modern, elegant, and highly interactive — inspired by Apple, Cartier, Tiffany, Swarovski, and luxury fashion brands.
+
+## Design Style
+
+* Full 3D luxury jewellery experience
+* Dark luxury background with soft pink neon glow
+* Glassmorphism + metallic reflections
+* Smooth scroll animations
+* Floating diamonds, rings, earrings, necklaces in 3D
+* High-end cinematic transitions
+* Responsive for mobile + desktop
+* Feminine luxury aesthetic
+* Rich hover effects
+* Premium typography
+* Smooth loading animation
+* Interactive cursor glow
+* Particle sparkle effects
+
+## Technology Stack
+
+Use:
+
+* Next.js
+* React
+* Tailwind CSS
+* Framer Motion
+* Three.js
+* React Three Fiber
+* GSAP animations
+* Lenis smooth scrolling
+
+## Hero Section
+
+Create a stunning hero section with:
+
+* Rotating 3D pink diamond ring
+* Animated luxury lighting
+* Slow floating particles
+* Elegant heading:
+  “PinkGem Studio”
+* Subheading:
+  “Luxury Jewellery Crafted For Queens”
+* Premium CTA Buttons:
+
+  * Explore Collection
+  * Shop Now
+
+## 3D Product Showcase
+
+Create interactive 3D product cards for:
+
+* Rings
+* Earrings
+* Necklaces
+* Bracelets
+* Pendants
+
+Each card should:
+
+* Rotate in 3D on hover
+* Show sparkle animation
+* Display product image
+* Show product name
+* Show price
+* Show discount badge
+* Show Add to Cart button
+* Show Buy Now button
+
+## Product Pricing Section
+
+Create a modern luxury pricing showcase with cards.
+
+Add sample products like:
+
+1. Pink Diamond Ring — ₹2,999
+2. Rose Gold Necklace — ₹4,999
+3. Luxury Pearl Earrings — ₹1,999
+4. Royal Pink Bracelet — ₹3,499
+5. Crystal Pendant Set — ₹5,999
+6. Queen Bridal Set — ₹9,999
+
+Each product should include:
+
+* Luxury image
+* Product details
+* Star ratings
+* Price
+* Discount percentage
+* Hover glow effect
+* Animated button
+
+## Homepage Sections
+
+Add:
+
+1. Hero Section
+2. Featured Collection
+3. 3D Jewellery Carousel
+4. Best Sellers
+5. New Arrivals
+6. Pricing Showcase
+7. Customer Reviews
+8. Instagram Gallery
+9. Newsletter Section
+10. Footer
+
+## Animation Requirements
+
+* Smooth cinematic scrolling
+* Floating jewellery movement
+* Scroll-triggered animations
+* Glow effects
+* Luxury shimmer animation
+* Animated gradients
+* Premium hover interactions
+* Motion blur transitions
+
+## Color Palette
+
+Use:
+
+* Soft Pink
+* Rose Gold
+* Black
+* White
+* Champagne Gold
+
+## Extra Premium Features
+
+* AI-style luxury loading screen
+* Floating gems in background
+* Luxury cursor animation
+* Music toggle button
+* Product quick preview modal
+* Dynamic cart animation
+* Animated checkout experience
+
+## UI Feel
+
+The website must feel:
+
+* Expensive
+* Premium
+* Feminine
+* Viral-worthy
+* Awwwards-level
+* Ultra modern
+* Cinematic
+* Interactive
+
+## Important
+
+* Make the website extremely visually impressive
+* Prioritize smooth animations and luxury feel
+* Ensure performance optimization
+* Use high-quality placeholder jewellery images
+* Make every section look unique and premium
+* Keep UI clean and elegant, not cluttered
+
+## Final Goal
+
+The final website should look like a luxury international jewellery brand with immersive 3D interactions and a premium shopping experience that instantly attracts customers and increases conversions.
